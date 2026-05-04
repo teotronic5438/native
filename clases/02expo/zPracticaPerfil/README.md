@@ -1,50 +1,61 @@
-# Welcome to your Expo app 👋
+# 📱 React Native - Clase 02
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+![React Native](https://img.shields.io/badge/React%20Native-Mobile%20Framework-blue)
+![Expo](https://img.shields.io/badge/Expo-Toolchain-black)
+![Status](https://img.shields.io/badge/Clase-02-green)
 
-## Get started
+Este proyecto corresponde a la **Clase 02** del curso de React Native.
 
-1. Install dependencies
+En esta etapa se trabajó en la creación de una **primera interfaz funcional**, incorporando componentes básicos y manejo de estado.
 
-   ```bash
-   npm install
-   ```
+---
 
-2. Start the app
+# 🧩 Contenido trabajado
 
-   ```bash
-   npx expo start
-   ```
+- Uso de componentes principales:
+  - `View`, `Text`, `Image`
+  - `TextInput` y `Button`
+- Manejo de estado con `useState`
+- Validación simple de inputs
+- Manejo del teclado con:
+  - `KeyboardAvoidingView`
+  - `ScrollView`
+- Uso de `SafeAreaView` para compatibilidad entre dispositivos
+- Estilado con `StyleSheet`
 
-In the output, you'll find options to open the app in a
+---
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+# 🖼 Vista de la app
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+![preview](./assets/images/app_clase02_practica.jpg)
 
-## Get a fresh project
+---
 
-When you're ready, run:
+# 📋 Descripción breve
 
-```bash
-npm run reset-project
-```
+Se desarrolló una **pantalla de perfil personal** que incluye:
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+- Imagen de perfil
+- Nombre y descripción
+- Una breve biografía
+- Un formulario simple para enviar un mensaje
 
-## Learn more
+El input valida que no esté vacío y muestra un alerta con el contenido ingresado.
 
-To learn more about developing your project with Expo, look at the following resources:
+---
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+# 🛠 Tecnologías
 
-## Join the community
+- React Native
+- Expo
+- JavaScript
 
-Join our community of developers creating universal apps.
+---
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+# 👨‍💻 Autor
+
+**Elías Orihuela**
+
+---
+
+Proyecto educativo - Curso React Native UTN Buenos Aires
