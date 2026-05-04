@@ -1,0 +1,375 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Elias Orihuela",
+      "username": "shinta",
+      "email": "elias.orihuela@gmail.com",
+      "phone": "11-3142-9555",
+      "website": "enigma.com.ar"
+    },
+    {
+      "id": "2",
+      "name": "Lucia Fernandez",
+      "username": "luciadev",
+      "email": "lucia.fernandez@gmail.com",
+      "phone": "11-5523-8899",
+      "website": "luciadev.com"
+    },
+    {
+      "id": "3",
+      "name": "Martin Gomez",
+      "username": "marting",
+      "email": "martin.gomez@gmail.com",
+      "phone": "11-6677-1122",
+      "website": "martincode.dev"
+    },
+    {
+      "id": "4",
+      "name": "Sofia Ramirez",
+      "username": "sofiar",
+      "email": "sofia.ramirez@gmail.com",
+      "phone": "11-9988-7766",
+      "website": "sofiaramirez.com"
+    },
+    {
+      "id": "5",
+      "name": "Diego Perez",
+      "username": "diegop",
+      "email": "diego.perez@gmail.com",
+      "phone": "11-4455-2233",
+      "website": "diegoperez.dev"
+    },
+    {
+      "id": "6",
+      "name": "Camila Torres",
+      "username": "camilat",
+      "email": "camila.torres@gmail.com",
+      "phone": "11-7788-3344",
+      "website": "camilaweb.com"
+    },
+    {
+      "id": "7",
+      "name": "Juan Lopez",
+      "username": "juanl",
+      "email": "juan.lopez@gmail.com",
+      "phone": "11-2233-4455",
+      "website": "juanlopez.dev"
+    },
+    {
+      "id": "8",
+      "name": "Valentina Ruiz",
+      "username": "valeruiz",
+      "email": "valentina.ruiz@gmail.com",
+      "phone": "11-5566-7788",
+      "website": "valeruiz.com"
+    },
+    {
+      "id": "9",
+      "name": "Nicolas Castro",
+      "username": "nicoc",
+      "email": "nicolas.castro@gmail.com",
+      "phone": "11-8899-0011",
+      "website": "nicocastro.dev"
+    },
+    {
+      "id": "10",
+      "name": "Florencia Diaz",
+      "username": "flord",
+      "email": "florencia.diaz@gmail.com",
+      "phone": "11-3344-5566",
+      "website": "flordiaz.com"
+    },
+    {
+      "id": "TZuYqxYrfTY",
+      "name": "Usuario Rapido",
+      "username": "userrapido",
+      "email": "usuario.rapido@gmail.com",
+      "phone": "11-1111-1111",
+      "website": "userrapido.com"
+    },
+    {
+      "id": "o1a-mm1_dc4",
+      "name": "Usuario Rapido",
+      "username": "userrapido",
+      "email": "usuario.rapido@gmail.com",
+      "phone": "11-1111-1111",
+      "website": "userrapido.com"
+    },
+    {
+      "id": "9aDtmWCUSdA",
+      "name": "Usuario Rapido",
+      "username": "userrapido",
+      "email": "usuario.rapido@gmail.com",
+      "phone": "11-1111-1111",
+      "website": "userrapido.com"
+    },
+    {
+      "id": "nGrx_q8P82s",
+      "name": "Usuario Rapido",
+      "username": "userrapido",
+      "email": "usuario.rapido@gmail.com",
+      "phone": "11-1111-1111",
+      "website": "userrapido.com"
+    },
+    {
+      "id": "urCc--EmUgw",
+      "name": "Usuario Rapido",
+      "username": "userrapido",
+      "email": "usuario.rapido@gmail.com",
+      "phone": "11-1111-1111",
+      "website": "userrapido.com"
+    },
+    {
+      "id": "YxG_gRPo5-c",
+      "name": "Usuario Rapido",
+      "username": "userrapido",
+      "email": "usuario.rapido@gmail.com",
+      "phone": "11-1111-1111",
+      "website": "userrapido.com"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "name": "Teclado Mecánico",
+      "description": "Teclado RGB switches blue",
+      "price": 120,
+      "category": "tecnologia",
+      "image": "https://picsum.photos/seed/1/300/300"
+    },
+    {
+      "id": "2",
+      "name": "Mouse Gamer",
+      "description": "Mouse óptico alta precisión",
+      "price": 60,
+      "category": "tecnologia",
+      "image": "https://picsum.photos/seed/2/300/300"
+    },
+    {
+      "id": "3",
+      "name": "Monitor 24\"",
+      "description": "Full HD 144Hz",
+      "price": 300,
+      "category": "tecnologia",
+      "image": "https://picsum.photos/seed/3/300/300"
+    },
+    {
+      "id": "4",
+      "name": "Auriculares",
+      "description": "Sonido envolvente",
+      "price": 80,
+      "category": "tecnologia",
+      "image": "https://picsum.photos/seed/4/300/300"
+    },
+    {
+      "id": "5",
+      "name": "Notebook",
+      "description": "16GB RAM SSD",
+      "price": 900,
+      "category": "tecnologia",
+      "image": "https://picsum.photos/seed/5/300/300"
+    },
+    {
+      "id": "6",
+      "name": "Remera Negra",
+      "description": "Algodón premium",
+      "price": 25,
+      "category": "ropa",
+      "image": "https://picsum.photos/seed/6/300/300"
+    },
+    {
+      "id": "7",
+      "name": "Jeans Slim",
+      "description": "Corte moderno",
+      "price": 50,
+      "category": "ropa",
+      "image": "https://picsum.photos/seed/7/300/300"
+    },
+    {
+      "id": "8",
+      "name": "Campera",
+      "description": "Abrigo invierno",
+      "price": 120,
+      "category": "ropa",
+      "image": "https://picsum.photos/seed/8/300/300"
+    },
+    {
+      "id": "9",
+      "name": "Zapatillas",
+      "description": "Deportivas urbanas",
+      "price": 90,
+      "category": "ropa",
+      "image": "https://picsum.photos/seed/9/300/300"
+    },
+    {
+      "id": "10",
+      "name": "Gorra",
+      "description": "Estilo casual",
+      "price": 20,
+      "category": "ropa",
+      "image": "https://picsum.photos/seed/10/300/300"
+    },
+    {
+      "id": "11",
+      "name": "Sofá",
+      "description": "3 cuerpos cómodo",
+      "price": 500,
+      "category": "hogar",
+      "image": "https://picsum.photos/seed/11/300/300"
+    },
+    {
+      "id": "12",
+      "name": "Mesa",
+      "description": "Madera maciza",
+      "price": 200,
+      "category": "hogar",
+      "image": "https://picsum.photos/seed/12/300/300"
+    },
+    {
+      "id": "13",
+      "name": "Silla",
+      "description": "Ergonómica",
+      "price": 70,
+      "category": "hogar",
+      "image": "https://picsum.photos/seed/13/300/300"
+    },
+    {
+      "id": "14",
+      "name": "Lámpara",
+      "description": "Luz cálida LED",
+      "price": 40,
+      "category": "hogar",
+      "image": "https://picsum.photos/seed/14/300/300"
+    },
+    {
+      "id": "15",
+      "name": "Alfombra",
+      "description": "Decorativa",
+      "price": 60,
+      "category": "hogar",
+      "image": "https://picsum.photos/seed/15/300/300"
+    },
+    {
+      "id": "16",
+      "name": "Pelota",
+      "description": "Fútbol profesional",
+      "price": 30,
+      "category": "deportes",
+      "image": "https://picsum.photos/seed/16/300/300"
+    },
+    {
+      "id": "17",
+      "name": "Raqueta",
+      "description": "Tenis aluminio",
+      "price": 80,
+      "category": "deportes",
+      "image": "https://picsum.photos/seed/17/300/300"
+    },
+    {
+      "id": "18",
+      "name": "Bicicleta",
+      "description": "Mountain bike",
+      "price": 400,
+      "category": "deportes",
+      "image": "https://picsum.photos/seed/18/300/300"
+    },
+    {
+      "id": "19",
+      "name": "Guantes",
+      "description": "Gym entrenamiento",
+      "price": 25,
+      "category": "deportes",
+      "image": "https://picsum.photos/seed/19/300/300"
+    },
+    {
+      "id": "20",
+      "name": "Botella",
+      "description": "Térmica acero",
+      "price": 15,
+      "category": "deportes",
+      "image": "https://picsum.photos/seed/20/300/300"
+    },
+    {
+      "id": "21",
+      "name": "Perfume",
+      "description": "Fragancia masculina",
+      "price": 70,
+      "category": "belleza",
+      "image": "https://picsum.photos/seed/21/300/300"
+    },
+    {
+      "id": "22",
+      "name": "Crema Facial",
+      "description": "Hidratante",
+      "price": 35,
+      "category": "belleza",
+      "image": "https://picsum.photos/seed/22/300/300"
+    },
+    {
+      "id": "23",
+      "name": "Shampoo",
+      "description": "Cabello seco",
+      "price": 18,
+      "category": "belleza",
+      "image": "https://picsum.photos/seed/23/300/300"
+    },
+    {
+      "id": "24",
+      "name": "Maquillaje",
+      "description": "Kit básico",
+      "price": 55,
+      "category": "belleza",
+      "image": "https://picsum.photos/seed/24/300/300"
+    },
+    {
+      "id": "25",
+      "name": "Cepillo",
+      "description": "Cabello profesional",
+      "price": 12,
+      "category": "belleza",
+      "image": "https://picsum.photos/seed/25/300/300"
+    },
+    {
+      "id": "26",
+      "name": "Libro",
+      "description": "Novela ficción",
+      "price": 20,
+      "category": "libros",
+      "image": "https://picsum.photos/seed/26/300/300"
+    },
+    {
+      "id": "27",
+      "name": "Agenda",
+      "description": "Organización diaria",
+      "price": 15,
+      "category": "libros",
+      "image": "https://picsum.photos/seed/27/300/300"
+    },
+    {
+      "id": "28",
+      "name": "Cuaderno",
+      "description": "100 hojas",
+      "price": 10,
+      "category": "libros",
+      "image": "https://picsum.photos/seed/28/300/300"
+    },
+    {
+      "id": "29",
+      "name": "Lapicera",
+      "description": "Tinta azul",
+      "price": 5,
+      "category": "libros",
+      "image": "https://picsum.photos/seed/29/300/300"
+    },
+    {
+      "id": "30",
+      "name": "Mochila",
+      "description": "Escolar resistente",
+      "price": 45,
+      "category": "libros",
+      "image": "https://picsum.photos/seed/30/300/300"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
