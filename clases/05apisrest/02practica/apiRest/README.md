@@ -1,50 +1,51 @@
-# Welcome to your Expo app 👋
+# 📱 React Native - Clase 05
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+![React Native](https://img.shields.io/badge/React%20Native-Mobile%20Framework-blue)
+![Expo](https://img.shields.io/badge/Expo-Toolchain-black)
+![API](https://img.shields.io/badge/REST-API-orange)
+![Status](https://img.shields.io/badge/Clase-05-green)
 
-## Get started
+Este proyecto corresponde a la **Clase 05** del curso de React Native.
 
-1. Install dependencies
+En esta etapa se trabajó el consumo de **APIs REST**, utilizando un backend simulado con **JSON Server** de forma local.
 
-   ```bash
-   npm install
-   ```
+---
 
-2. Start the app
+# 🌐 Contenido trabajado
 
-   ```bash
-   npx expo start
-   ```
+- Consumo de APIs REST
+- Uso de `fetch` / `async-await`
+- Manejo de datos desde un backend
+- Simulación de API con **JSON Server**
+- Creación de un servidor local
+- Manejo de estados (carga, datos)
 
-In the output, you'll find options to open the app in a
+---
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+# 🖼 Vista de la app
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+![preview](./assets/images/clase05_api.jpg)
 
-## Get a fresh project
+---
 
-When you're ready, run:
+# 📋 Descripción breve
+
+Se desarrolló una aplicación que consume datos desde una API REST local.
+
+Para esto se utilizó **JSON Server**, creando un backend simulado que permite:
+
+- Obtener datos (GET)
+- Simular estructura de recursos
+- Trabajar como si fuera una API real
+
+La app realiza peticiones al servidor local y muestra la información en pantalla.
+
+---
+
+# ⚙️ Backend (JSON Server)
+
+Se configuró un servidor local con JSON Server:
 
 ```bash
-npm run reset-project
+npx json-server --watch db.json --port 3000
 ```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
