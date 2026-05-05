@@ -26,6 +26,11 @@ En esta etapa se trabajó el consumo de **APIs REST**, utilizando un backend sim
 
 ![preview](./assets/images/clase05_api.jpg)
 
+<br/><br/>
+
+Esta segunda vista corresponde a la clase 07 (theming)
+![preview](./assets/images/clase06theming.jpg)
+
 ---
 
 # 📋 Descripción breve
